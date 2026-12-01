@@ -397,9 +397,33 @@
         "https://www.darizard9.com/products/ultra-premiun-dia-30-anirsario",
         "https://www.darizard9.com/products/delta-regn-boostr-box",
         "https://www.darizard9.com/products/bundle-30-anivrsrio",
-        "https://www.darizard9.com/products/elite-trainer-box-delta-reign"
+        "https://www.darizard9.com/products/elite-trainer-box-delta-reign",
+        "https://www.darizard9.com/products/ultra-premim-collction-30th-annversary-night",
+        "https://www.darizard9.com/products/ultra-premim-colletion-30th-anniversary-day",
+        "https://www.darizard9.com/products/premium-collention-ditto",
+        "https://www.darizard9.com/products/ultra-premiu-nche-30-anirsario",
+        "https://www.darizard9.com/products/uutra-piun-dia-30-aniversario",
+        "https://www.darizard9.com/products/caja-de-entrnador-elte-celeracion-30-anivrario"
       ],
       "recent": [
+        {
+          "url": "https://www.darizard9.com/products/ultra-premim-colletion-30th-anniversary-day",
+          "name": "Ultra Premium Collection 30th Anniversary - Day",
+          "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-tcg-30th-celebration-ultra-premium-collection-day-eng-mentastore-8235096.webp?v=1794295482",
+          "imageLocal": "img/6a4ea997ffd4.webp",
+          "price": "399,99 €",
+          "inStock": false,
+          "foundAt": "2026-12-01T09:22:45.333Z"
+        },
+        {
+          "url": "https://www.darizard9.com/products/ultra-premim-collction-30th-annversary-night",
+          "name": "Ultra Premium Collection 30th Anniversary - Night",
+          "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-tcg-ultra-premium-collection-night-30th-celebration.webp?v=1794295298",
+          "imageLocal": "img/8ca1863d873c.webp",
+          "price": "419,99 €",
+          "inStock": true,
+          "foundAt": "2026-12-01T09:22:45.333Z"
+        },
         {
           "url": "https://www.darizard9.com/products/ultra-premium-dia-30-anirsario",
           "name": "Ultra Prémium Día 30 Aniversario",
@@ -482,7 +506,30 @@
           "foundAt": "2026-10-29T07:55:56.689Z"
         }
       ],
-      "tracked": []
+      "tracked": [
+        {
+          "url": "https://www.darizard9.com/products/ultra-premim-collction-30th-annversary-night",
+          "store": "darizard9.com",
+          "name": "Ultra Premium Collection 30th Anniversary - Night",
+          "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-tcg-ultra-premium-collection-night-30th-celebration.webp?v=1794295298",
+          "imageLocal": "img/8ca1863d873c.webp",
+          "price": "419,99 €",
+          "priceValue": 419.99,
+          "inStock": true,
+          "lastChange": "2026-12-01T09:22:45.333Z"
+        },
+        {
+          "url": "https://www.darizard9.com/products/ultra-premim-colletion-30th-anniversary-day",
+          "store": "darizard9.com",
+          "name": "Ultra Premium Collection 30th Anniversary - Day",
+          "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-tcg-30th-celebration-ultra-premium-collection-day-eng-mentastore-8235096.webp?v=1794295482",
+          "imageLocal": "img/6a4ea997ffd4.webp",
+          "price": "399,99 €",
+          "priceValue": 399.99,
+          "inStock": false,
+          "lastChange": "2026-12-01T09:22:45.333Z"
+        }
+      ]
     },
     {
       "key": "https://flashstore.es|col:cajas-de-coleccion",
