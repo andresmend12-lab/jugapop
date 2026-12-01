@@ -515,8 +515,8 @@
           "imageLocal": "img/8ca1863d873c.webp",
           "price": "419,99 €",
           "priceValue": 419.99,
-          "inStock": true,
-          "lastChange": "2026-12-01T09:22:45.333Z"
+          "inStock": false,
+          "lastChange": "2026-12-01T09:23:50.252Z"
         },
         {
           "url": "https://www.darizard9.com/products/ultra-premim-colletion-30th-anniversary-day",
