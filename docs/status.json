@@ -256,8 +256,8 @@
           "imageLocal": "img/281f208b9aa1.png",
           "price": "476,00 €",
           "priceValue": 476,
-          "inStock": true,
-          "lastChange": "2026-12-02T14:39:47.725Z"
+          "inStock": false,
+          "lastChange": "2026-12-02T14:40:50.595Z"
         },
         {
           "url": "https://www.jjcollection.es/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles",
