@@ -701,7 +701,7 @@
       ],
       "tracked": [],
       "failingSince": "2026-12-08T15:07:24.151Z",
-      "failAlerted": false,
+      "failAlerted": true,
       "error": "HTTP 403"
     },
     {
