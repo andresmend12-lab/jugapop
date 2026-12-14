@@ -946,13 +946,13 @@
         {
           "url": "https://toprocketshop.com/products/protector-acrilico-magnetico-upc-reserva",
           "store": "toprocketshop.com",
-          "name": "PROTECTOR ACRÍLICO MAGNÉTICO UPC - RESERVA",
+          "name": "PROTECTOR ACRÍLICO MAGNÉTICO UPC",
           "image": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/IMG_6233.jpg?v=1795630404",
           "imageLocal": "img/f02474226ce5.jpg",
           "price": "32,90 €",
           "priceValue": 32.9,
-          "inStock": false,
-          "lastChange": "2026-11-26T17:42:17.711Z"
+          "inStock": true,
+          "lastChange": "2026-12-14T13:44:06.865Z"
         },
         {
           "url": "https://toprocketshop.com/products/ultra-premium-collection-terapagos-espanol",
