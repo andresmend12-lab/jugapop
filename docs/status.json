@@ -256,8 +256,8 @@
           "name": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
           "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/UPC-1-Photoroom.png?v=1786037560",
           "imageLocal": "img/281f208b9aa1.png",
-          "price": "471,00 €",
-          "priceValue": 471,
+          "price": "680,00 €",
+          "priceValue": 680,
           "inStock": false,
           "lastChange": "2026-12-02T14:40:50.595Z"
         },
@@ -267,8 +267,8 @@
           "name": "Pokémon TCG - Team Rocket's Moltres ex Ultra Premium Collection (ingles)",
           "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/upfc2-Photoroom.png?v=1778510982",
           "imageLocal": "img/1dc01f053eae.png",
-          "price": "362,00 €",
-          "priceValue": 362,
+          "price": "522,00 €",
+          "priceValue": 522,
           "inStock": false,
           "lastChange": "2026-11-12T08:19:08.983Z"
         },
@@ -278,8 +278,8 @@
           "name": "Pokémon TCG - Ultra Premium Collection Mega Charizard X Phantasmal Flames (ESPAÑOL) (Daño superficiales)",
           "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/Pok_mon-Phantasmal_Flames-Ultra-premiun-collecion1-jjcollectionpng-Photoroom.png?v=1762616437",
           "imageLocal": "img/a72c2bd5cbb1.png",
-          "price": "204,00 €",
-          "priceValue": 204,
+          "price": "294,00 €",
+          "priceValue": 294,
           "inStock": false,
           "lastChange": "2026-11-12T08:19:08.983Z"
         },
@@ -289,8 +289,8 @@
           "name": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
           "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/UPC-UMBREON-1-Photoroom.png?v=1786038031",
           "imageLocal": "img/ede9cf7b6e9f.png",
-          "price": "493,00 €",
-          "priceValue": 493,
+          "price": "711,00 €",
+          "priceValue": 711,
           "inStock": false,
           "lastChange": "2026-11-12T08:19:08.983Z"
         }
@@ -740,7 +740,10 @@
           "inStock": true,
           "lastChange": "2026-12-11T12:04:28.467Z"
         }
-      ]
+      ],
+      "failingSince": "2026-12-18T11:03:45.006Z",
+      "failAlerted": false,
+      "error": "HTTP 403"
     },
     {
       "key": "https://toprocketshop.com|col:all",
