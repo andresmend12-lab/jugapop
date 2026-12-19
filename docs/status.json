@@ -1000,7 +1000,10 @@
           "inStock": false,
           "lastChange": "2026-11-12T08:19:08.983Z"
         }
-      ]
+      ],
+      "failingSince": "2026-12-19T21:04:00.183Z",
+      "failAlerted": false,
+      "error": "fetch failed | HTTP 400 | Falta la URL de la categoría"
     }
   ]
 }
