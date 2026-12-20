@@ -758,7 +758,7 @@
         }
       ],
       "failingSince": "2026-12-20T18:55:08.197Z",
-      "failAlerted": false,
+      "failAlerted": true,
       "error": "HTTP 403"
     },
     {
