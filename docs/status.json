@@ -752,7 +752,7 @@
         }
       ],
       "failingSince": "2026-12-23T00:31:09.132Z",
-      "failAlerted": false,
+      "failAlerted": true,
       "error": "HTTP 500 | HTTP 403"
     },
     {
