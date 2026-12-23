@@ -750,10 +750,7 @@
           "inStock": true,
           "lastChange": "2026-12-11T12:04:28.467Z"
         }
-      ],
-      "failingSince": "2026-12-23T00:31:09.132Z",
-      "failAlerted": true,
-      "error": "HTTP 500 | HTTP 403"
+      ]
     },
     {
       "key": "https://toprocketshop.com|col:all",
